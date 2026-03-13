@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطبعة بنر</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+       <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">بنر</span>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">الرئيسية</a></li>
+                    <li><a href="products.html" class="nav-link">منتجاتنا</a></li>
+                </ul>
+            </nav>
+            <div class="header-search">
+                <form class="search-form" onsubmit="return false;">
+                    <input type="text" id="headerSearch" class="search-input" placeholder="ابحث عن منتج...">
+                    <button type="button" class="search-btn" onclick="headerSearchRedirect()">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </form>
+            </div>
+            <div class="header-phone">
+                <a href="tel:0549075706" class="phone-link">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>0549075706</span>
+                </a>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link active">الرئيسية</a></li>
+                <li><a href="products.html" class="mobile-nav-link">منتجاتنا</a></li>
+            </ul>
+            <div class="mobile-phone">
+                <a href="tel:0549075706" class="phone-link">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>0549075706</span>
+                </a>
+            </div>
+            <div class="mobile-search">
+                <form class="search-form" onsubmit="return false;">
+                    <input type="text" class="search-input mobile-search-input" placeholder="ابحث عن منتج...">
+                    <button type="button" class="search-btn" onclick="headerSearchRedirect()">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">بنر ... حيث تلتقي الجودة بالفخامة</h1>
+            <p class="hero-subtitle">مطبعة متخصصة في إخراج أفكارك بأعلى المعايير</p>
+            <a href="products.html" class="hero-btn">تصفح منتجاتنا</a>
+        </div>
+    </section>
+    <section class="featured-products section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">منتجاتنا المميزة</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="products-grid featured-grid">
+                <div class="product-card">
+                    <div class="product-image-placeholder">
+                         <img src="image/15.jpg" alt="كروت شخصية " title="كروت شخصية">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">كروت شخصية</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image-placeholder">
+                         <img src="image/2.jpg" alt="بنر" title="بنر">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">بنر</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image-placeholder">
+                         <img src="image/10.jpg" alt="بروشور مطوي" title="بروشور مطوي" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">بروشور مطوي</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image-placeholder">
+                         <img src="image/22.jpg" alt="لوحات جدارية" title="لوحات جدارية" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">لوحات جدارية</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image-placeholder">
+                        <img src="image/21.jpg" alt="تيشيرتات" title="تيشيرتات" style="height: 100%; width: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">تيشيرتات</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image-placeholder">
+                       <img src="image/6.jpg" alt="اكواب سيراميك" title="اكواب سيراميك" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">اكواب سيراميك</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="view-all-wrapper">
+                <a href="products.html" class="view-all-btn">عرض جميع المنتجات</a>
+            </div>
+        </div>
+    </section>
+    <section class="why-quality section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">لماذا الجودة في بنر؟</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="quality-grid">
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 class="quality-title">أحدث التقنيات</h3>
+                    <p class="quality-text">نستخدم أحدث ماكينات الطباعة الرقمية والأوفست لضمان أعلى جودة في كل منتج نقدمه لعملائنا.</p>
+                </div>
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="quality-title">خامات فاخرة</h3>
+                    <p class="quality-text">نختار أجود أنواع الورق والأحبار والمواد الخام لنضمن لك منتجاً يليق بعلامتك التجارية.</p>
+                </div>
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="quality-title">دقة ألوان عالية</h3>
+                    <p class="quality-text">نظام معايرة ألوان متقدم يضمن تطابق الألوان المطبوعة مع التصميم الأصلي بدقة متناهية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <h4 class="footer-title">تواصل معنا</h4>
+                <ul class="footer-contact-list">
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:0549075706">0549075706</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="/cdn-cgi/l/email-protection#c1a8afa7ae81a3a0afafa4b3efa2aeac"><span class="__cf_email__" data-cfemail="422b2c242d0220232c2c27306c212d2f">[email&#160;protected]</span></a>
+                    </li>
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>المملكة العربية السعودية - الرياض</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">روابط سريعة</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="products.html">منتجاتنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">عن بنر</h4>
+                <p class="footer-about">مطبعة بنر متخصصة في تقديم خدمات الطباعة بأعلى معايير الجودة والفخامة. نسعى دائماً لتحويل أفكاركم إلى واقع ملموس.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="copyright">© 2026 بنر. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="./script.js"></script>
+</body>
+
+</html>

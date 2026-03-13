@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتجاتنا | بنر</title>
+    <!-- Google Fonts: Cairo + Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- ============================================ -->
+    <!-- Header - الشريط العلوي (نفس الهيدر في الصفحة الرئيسية) -->
+    <!-- ============================================ -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">بنر</span>
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="products.html" class="nav-link active">منتجاتنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-search">
+                <form class="search-form" onsubmit="return false;">
+                    <input type="text" id="headerSearch" class="search-input" placeholder="ابحث عن منتج...">
+                    <button type="button" class="search-btn" onclick="searchProducts(document.getElementById('headerSearch').value)">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </form>
+            </div>
+
+            <div class="header-phone">
+                <a href="tel:0549075706" class="phone-link">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>0549075706</span>
+                </a>
+            </div>
+
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">الرئيسية</a></li>
+                <li><a href="products.html" class="mobile-nav-link active">منتجاتنا</a></li>
+            </ul>
+            <div class="mobile-phone">
+                <a href="tel:0549075706" class="phone-link">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>0549075706</span>
+                </a>
+            </div>
+            <div class="mobile-search">
+                <form class="search-form" onsubmit="return false;">
+                    <input type="text" class="search-input mobile-search-input" placeholder="ابحث عن منتج...">
+                    <button type="button" class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================ -->
+    <!-- Products Page Header -->
+    <!-- ============================================ -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">منتجاتنا</h1>
+            <p class="page-subtitle">اكتشف مجموعتنا الكاملة من المنتجات المطبوعة بأعلى معايير الجودة والفخامة</p>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- Products Search Bar - شريط البحث -->
+    <!-- ============================================ -->
+    <section class="products-search-section">
+        <div class="container">
+            <div class="products-search-wrapper">
+                <input type="text" id="productsSearch" class="products-search-input" placeholder="ابحث في المنتجات..." oninput="searchProducts(this.value)">
+                <i class="fas fa-search products-search-icon"></i>
+            </div>
+            <p class="search-results-text" id="searchResultsText"></p>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- All Products Grid - شبكة جميع المنتجات -->
+    <!-- ============================================ -->
+    <section class="all-products section-padding">
+        <div class="container">
+            <div class="products-grid all-products-grid" id="productsGrid">
+                <div class="product-card" data-name="اكواب سيراميك">
+                    <div class="product-image-placeholder">
+                     
+                      <img src="image/6.jpg" alt="اكواب سيراميك" title="اكواب سيراميك" style="height: 100%; width: 600px;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">اكواب سيراميك</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="كتب">
+                    <div class="product-image-placeholder">
+                        <img src="image/4.jpg" alt="كتب" title="كتب">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">كتب</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="نوت بوك">
+                    <div class="product-image-placeholder">
+                     <img src="image/13.jpg" alt="نوت بوك" title="نوت بوك" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">نوت بوك</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="تيشيرتات">
+                    <div class="product-image-placeholder">
+                     <img src="image/21.jpg" alt="تيشيرتات" title="تيشيرتات">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">تيشيرتات</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="بوكسات">
+                    <div class="product-image-placeholder">
+                         <img src="image/5.jpg" alt="بوكسات" title="بوكسات" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">بوكسات</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="ستيكرات">
+                    <div class="product-image-placeholder">
+                        <img src="image/19.jpg" alt="ستيكرات" title="ستيكرات" style="width: 100%;height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">ستيكرات</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="اظرف">
+                    <div class="product-image-placeholder">
+                         <img src="image/1.jpg" alt="اظرف" title="اظرف" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">اظرف</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="بروشور مطوي">
+                    <div class="product-image-placeholder">
+                        <img src="image/10.jpg" alt="بروشور مطوي" title="بروشور مطوي" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">بروشور مطوي</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="مجلات">
+                    <div class="product-image-placeholder">
+                        <img src="image/12.jpg" alt="مجلات" title="مجلات" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">مجلات</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="اوراق مراسلات">
+                    <div class="product-image-placeholder">
+                    <img src="image/8.jpg" alt="اوراق مراسلات" title="اوراق مراسلات" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">اوراق مراسلات</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="تاغات">
+                    <div class="product-image-placeholder">
+                         <img src="image/20.jpg" alt="تاغات" title="تاغات" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">تاغات</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="لوحات طرق إعلانية">
+                    <div class="product-image-placeholder">
+                        <img src="image/16.jpg" alt="لوحات طرق اعلانية" title="لوحات طرق اعلانية">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">لوحات طرق إعلانية</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="اعلام ريشة">
+                    <div class="product-image-placeholder">
+                         <img src="image/9.jpg" alt="اعلام ريشة" title="اعلام ريشة" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">اعلام ريشة</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="اكياس مغلقة">
+                    <div class="product-image-placeholder">
+                        <img src="image/7.jpg" alt="اكياس مغلقة" title="اكياس مغلقة" style="width: 100% ; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">اكياس مغلقة</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="اكياس ورق غرافت">
+                    <div class="product-image-placeholder">
+                        <img src="image/11.jpg" alt="اكياس ورق غرافت" title="اكياس ورق غرافت" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">اكياس ورق غرافت</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="بنر">
+                    <div class="product-image-placeholder">
+                        <img src="image/2.jpg" alt="بنر" title="بنر">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">بنر</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="كروت شخصية">
+                    <div class="product-image-placeholder">
+                        <img src="image/15.jpg" alt="كروت شخصية" title="كروت شخصية">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">كروت شخصية</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="لوحات جدارية">
+                    <div class="product-image-placeholder">
+                        <img src="image/22.jpg" alt="لوحات جدارية" title="لوحات جدارية" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">لوحات جدارية</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="أكواب ورقية">
+                    <div class="product-image-placeholder">
+                       <img src="image/14.jpg" alt="اكواب ورقية" title="اكواب ورقية" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">أكواب ورقية</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="رول اب">
+                    <div class="product-image-placeholder">
+                      <img src="image/17.jpg" alt="رول اب" title="رول اب" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">رول اب</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="اختام">
+                    <div class="product-image-placeholder">
+                        <img src="image/18.jpg" alt="اختام" title="اختام">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">اختام</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-name="فواتير">
+                    <div class="product-image-placeholder">
+                      <img src="image/3.jpg" alt="فواتير" title="فواتير" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">فواتير</h3>
+                        <a href="tel:0549075706" class="product-phone">
+                            <i class="fas fa-phone-alt"></i> 0549075706
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            <!-- رسالة عدم وجود نتائج -->
+            <div class="no-results" id="noResults" style="display: none;">
+                <i class="fas fa-search"></i>
+                <p>لم يتم العثور على منتجات مطابقة لبحثك</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- Footer - التذييل -->
+    <!-- ============================================ -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <h4 class="footer-title">تواصل معنا</h4>
+                <ul class="footer-contact-list">
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:0549075706">0549075706</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="/cdn-cgi/l/email-protection#6c05020a032c0e0d0202091e420f0301"><span class="__cf_email__" data-cfemail="8ee7e0e8e1ceecefe0e0ebfca0ede1e3">[email&#160;protected]</span></a>
+                    </li>
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>المملكة العربية السعودية - الرياض</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">روابط سريعة</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="products.html">منتجاتنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">عن بنر</h4>
+                <p class="footer-about">مطبعة بنر متخصصة في تقديم خدمات الطباعة بأعلى معايير الجودة والفخامة. نسعى دائماً لتحويل أفكاركم إلى واقع ملموس.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="copyright">© 2026 بنر. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="./script.js"></script>
+</body>
+
+</html>
